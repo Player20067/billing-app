@@ -1,0 +1,45 @@
+{
+  "portal": {
+    "name": "Your Portal Name",
+    "tagline": "Unified Citizen & Official Portal",
+    "copyright": "© 2026 Your Portal Name. All rights reserved."
+  },
+  "home": {
+    "badge": "Live Digital Portal",
+    "headline": "Fast, Transparent Public Services in One Place",
+    "description": "Access citizen services, track applications, and manage departmental workflows directly through our unified portal.",
+    "citizenLoginText": "Log in to submit applications, check status updates, and download approved certificates.",
+    "officialLoginText": "Authorized personnel portal for reviewing applications, updating records, and managing operations."
+  },
+  "stats": [
+    { "label": "Registered Citizens", "value": "0" },
+    { "label": "Services Online", "value": "0" },
+    { "label": "Applications Processed", "value": "0" },
+    { "label": "Active Offices", "value": "0" }
+  ],
+  "notices": [
+    { "date": "03 Dec 2026", "title": "Portal connected to centralized ZIP database." }
+  ],
+  "services": [
+    {
+      "id": "SRV-01",
+      "title": "New Application Submission",
+      "description": "Submit service requests online with instant reference tracking."
+    },
+    {
+      "id": "SRV-02",
+      "title": "Application Status Tracking",
+      "description": "Check real-time approval progress using your reference ID."
+    },
+    {
+      "id": "SRV-03",
+      "title": "Certificate Verification",
+      "description": "Verify issued documents and official records securely."
+    }
+  ],
+  "contact": {
+    "address": "Office Address, City, State - PIN",
+    "email": "helpdesk@yourportal.in",
+    "phone": "+91-00000-00000"
+  }
+}
